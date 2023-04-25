@@ -14,7 +14,7 @@
 
 # Nuevo procedimiento [[Ir arriba]](#Tabla-de-contenidos)
 
-El pasado 20 de abril de 2023 entró en vigor [Real Decreto 888/2022](https://www.boe.es/eli/es/rd/2022/10/18/888)
+El pasado 20 de abril de 2023 entró en vigor [Real Decreto 888/2022](https://www.boe.es/eli/es/rd/2022/10/18/888/?target=_blank)
 
 == TODO ==
 
