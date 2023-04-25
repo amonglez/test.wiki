@@ -85,7 +85,7 @@ Hay que tener en cuenta, que dentro de cada uno de los baremos hay a su vez tres
 	Pretende conformar un documento abierto y dinámico, con la posibilidad de actualizaciones periódicas. 
 
 
-## Evaluación de las funciones y estructura corporales (BDGP) [[Ir arriba]](#Tabla-de-contenidos)
+## :one: Evaluación de las funciones y estructura corporales (BDGP) [[Ir arriba]](#Tabla-de-contenidos)
 
 ### Deficiencia global 
 
