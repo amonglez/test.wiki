@@ -113,7 +113,7 @@ flowchart TB
 	end
 ````
 
-## 2️⃣ Evaluación de las capacidades (BLA) [[Ir arriba]](#Tabla-de-contenidos)
+## :two: Evaluación de las capacidades (BLA) [[Ir arriba]](#Tabla-de-contenidos)
 
 ### Limitaciones en la actividad 
 
@@ -172,21 +172,21 @@ flowchart
 
 Dentro de las limitaciones de actividad, se van a recoger también con dos baremos especializados:
 
-### ↘️ Autocuidado
+### :arrow_lower_right: Autocuidado
 
 **Baremo de Limitación Grave y Total en el dominio del Autocuidado (BLGTAA)**
 
 >Determina la dependencia de terceros en los actos cotidianos de la vida diaria enfocado a **personas con ≥75% de discapacidad física** (DF).
 <br>
 
-### ↘️ Movilidad
+### :arrow_lower_right: Movilidad
 
 **Baremo de Limitaciones en las Actividades de Movilidad (BLAM)**
 
 >Medirá la movilidad reducida, la cual se considerará cuando se obtenga una **limitación final de la movilidad superior o igual al 25%**, reflejando a su vez la dificultad para el uso del transporte público.
 <br>
 
-## 3️⃣ Evaluación del desempeño.  (BRP-QD) [[Ir arriba]](#Tabla-de-contenidos)
+## :three: Evaluación del desempeño.  (BRP-QD) [[Ir arriba]](#Tabla-de-contenidos)
 
 ### Restricciones en la participación
 
@@ -244,7 +244,7 @@ flowchart
 	end
 ````
 
-## 4️⃣ Evaluación de los factores contextuales (BFCA) [[Ir arriba]](#Tabla-de-contenidos)
+## :four: Evaluación de los factores contextuales (BFCA) [[Ir arriba]](#Tabla-de-contenidos)
 
 ### Barreras ambientales
 
