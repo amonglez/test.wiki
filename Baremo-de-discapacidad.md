@@ -172,13 +172,13 @@ flowchart
 
 Dentro de las limitaciones de actividad, se van a recoger también con dos baremos especializados:
 
-#### Autocuidado
+### ↘️ Autocuidado
 ___
 **Baremo de Limitación Grave y Total en el dominio del Autocuidado (BLGTAA)**
 
 >Determina la dependencia de terceros en los actos cotidianos de la vida diaria enfocado a personas con ≥75% de discapacidad física (DF).
 
-#### Movilidad
+### ↘️ Movilidad
 ___
 **Baremo de Limitaciones en las Actividades de Movilidad (BLAM)**
 
@@ -243,7 +243,7 @@ flowchart
 	end
 ````
 
-## 4️⃣ Evaluación de los factores contextuales (BFCA) [[Ir arriba]] (#Tabla-de-contenidos)
+## 4️⃣ Evaluación de los factores contextuales (BFCA) [[Ir arriba]](#Tabla-de-contenidos)
 
 ### Barreras ambientales
 
