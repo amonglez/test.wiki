@@ -1,11 +1,15 @@
 # [Tabla de contenidos](#Tabla-de-contenidos)
 <!-- MarkdownTOC -->
-1. [Nuevo procedimiento](#nuevo-procedimiento)
+1. [Nuevo procedimiento](#nuevo-procedimiento-ir-arriba)
 2. [Baremos de discapacidad](#baremos-de-discapacidad)
-<br>i. [Evaluación de las funciones y estructura corporales]() (BDGP)
-<br>ii. [Evaluación de las capacidades]() (BLA)
-<br>iii. [Evaluación del desempeño]() (BRP-QD)
-<br>iv. [Evaluación de los factores contextuales/barreras ambientales]() (BFCA)
+<br>&emsp;• [Intervalos de gravedad](#intervalos-de-gravedad-ir-arriba)
+<br>&emsp;• [Niveles de aplicación](#niveles-de-aplicación-ir-arriba)
+<br>i. [Evaluación de las funciones y estructura corporales](#one-evaluación-de-las-funciones-y-estructura-corporales-bdgp-ir-arriba) (BDGP)
+<br>ii. [Evaluación de las capacidades](#two-evaluación-de-las-capacidades-bla-ir-arriba) (BLA)
+<br>&emsp;• [Autocuidado](#arrow_lower_right-autocuidado)
+<br>&emsp;• [Movilidad](#arrow_lower_right-movilidad)
+<br>iii. [Evaluación del desempeño](#three-evaluación-del-desempeño--brp-qd-ir-arriba) (BRP-QD)
+<br>iv. [Evaluación de los factores contextuales/barreras ambientales](#four-evaluación-de-los-factores-contextuales-bfca-ir-arriba) (BFCA)
 <!-- /MarkdownTOC -->
 
 # Nuevo procedimiento [[Ir arriba]](#Tabla-de-contenidos)
