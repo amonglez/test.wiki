@@ -8,7 +8,7 @@
 <br>iv. [Evaluación de los factores contextuales/barreras ambientales]() (BFCA)
 <!-- /MarkdownTOC -->
 
-# Nuevo procedimiento [Ir arriba](#Tabla-de-contenidos)[1]
+# Nuevo procedimiento [[Ir arriba]](#Tabla-de-contenidos)
 
 El pasado 20 de abril de 2023 entró en vigor [Real Decreto 888/2022]([https://www.boe.es/eli/es/rd/2022/10/18/888](https://www.boe.es/eli/es/rd/2022/10/18/888 "Permalink ELI")) 
 
@@ -26,7 +26,7 @@ Además este nuevo sistema, también trae consigo importantes mejoras:
 	(Esto supuestamente ya estaba establecido de esta forma en la anterior ley, pero en la práctica estaba muy lejos de cumplirse, pudiendo demorarse hasta un año. Veremos si ponen los medios para se efectue en plazo.)
 
 
-# Baremo de discapacidad [[Ir arriba]](#Tabla-de-contenidos)[1]
+# Baremo de discapacidad [[Ir arriba]](#Tabla-de-contenidos)
 
 Antes que nada, es necesario explicar los conceptos básicos de este Real Decreto, para poder comprender el procedimiento de cara a su posterior aplicación. 
 
@@ -67,7 +67,7 @@ class BFCA {
 |  ↘️ 	| **Autocuidado**<br>BLGTAA                            	| -                        	| -                         	| 0 - 4%                         	| 5 - 74%                     	| > = 75%                      	|
 | 3️⃣ 	| **Desempleño**<br>Restricciones participación<br>BRP 	| 0 - 4%                   	| 5 - 24%                   	| 25 - 49%                       	| 50 - 95%                    	| > 95%                        	|
 
-### Niveles de aplicación [[Ir arriba]][1]
+### Niveles de aplicación [[Ir arriba]](#Tabla-de-contenidos)
 
 Hay que tener en cuenta, que dentro de cada uno de los baremos hay a su vez tres niveles de aplicación:
 
@@ -84,8 +84,8 @@ Hay que tener en cuenta, que dentro de cada uno de los baremos hay a su vez tres
 	Pretende conformar un documento abierto y dinámico, con la posibilidad de actualizaciones periódicas. 
 
 
-## 1️⃣ Evaluación de las funciones y estructura corporales (BDGP) [[Ir arriba]][1]
----
+## 1️⃣ Evaluación de las funciones y estructura corporales (BDGP) [[Ir arriba]](#Tabla-de-contenidos)
+
 ### Deficiencia global 
 
 (➕) **Valor Inicial de Ajuste (VIA)** → Criterio principal marcado por el informe médico.
@@ -113,8 +113,8 @@ flowchart TB
 	end
 ````
 
-## 2️⃣ Evaluación de las capacidades (BLA) [[Ir arriba]][1]
----
+## 2️⃣ Evaluación de las capacidades (BLA) [[Ir arriba]](#Tabla-de-contenidos)
+
 ### Limitaciones en la actividad 
 
 (➕/➖) **Al alza o baja** → Critero secundario de ajuste (CSA). Pueden aumental o disminir el valor del criterio principal (VIA).
@@ -172,21 +172,21 @@ flowchart
 
 Dentro de las limitaciones de actividad, se van a recoger también con dos baremos especializados:
 
-##### Autocuidado
+#### Autocuidado
 ___
 **Baremo de Limitación Grave y Total en el dominio del Autocuidado (BLGTAA)**
 
 >Determina la dependencia de terceros en los actos cotidianos de la vida diaria enfocado a personas con ≥75% de discapacidad física (DF).
 
-##### Movilidad
+#### Movilidad
 ___
 **Baremo de Limitaciones en las Actividades de Movilidad (BLAM)**
 
 >Medirá la movilidad reducida, la cual se considerará cuando se obtenga una limitación final de la movilidad superior o igual al 25%, reflejando a su vez la dificultad para el uso del transporte público.
 
 
-## 3️⃣ Evaluación del desempeño.  (BRP-QD) [[Ir arriba]][1]
----
+## 3️⃣ Evaluación del desempeño.  (BRP-QD) [[Ir arriba]](#Tabla-de-contenidos)
+
 ### Restricciones en la participación
 
 (➕/➖) **Al alza o baja** → Critero secundario de ajuste (CSA). Pueden aumental o disminir el valor de la puntuación asignada hasta este punto. 
@@ -243,8 +243,8 @@ flowchart
 	end
 ````
 
-## 4️⃣ Evaluación de los factores contextuales (BFCA) [[Ir arriba]][1]
----
+## 4️⃣ Evaluación de los factores contextuales (BFCA) [[Ir arriba]] (#Tabla-de-contenidos)
+
 ### Barreras ambientales
 
 ⚠️ **No siempre será evaluado, ya que dependerá de la condición de la persona solicitante**
