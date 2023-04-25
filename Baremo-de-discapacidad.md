@@ -173,17 +173,18 @@ flowchart
 Dentro de las limitaciones de actividad, se van a recoger también con dos baremos especializados:
 
 ### ↘️ Autocuidado
-___
+
 **Baremo de Limitación Grave y Total en el dominio del Autocuidado (BLGTAA)**
 
->Determina la dependencia de terceros en los actos cotidianos de la vida diaria enfocado a personas con ≥75% de discapacidad física (DF).
+>Determina la dependencia de terceros en los actos cotidianos de la vida diaria enfocado a **personas con ≥75% de discapacidad física** (DF).
+<br>
 
 ### ↘️ Movilidad
-___
+
 **Baremo de Limitaciones en las Actividades de Movilidad (BLAM)**
 
->Medirá la movilidad reducida, la cual se considerará cuando se obtenga una limitación final de la movilidad superior o igual al 25%, reflejando a su vez la dificultad para el uso del transporte público.
-
+>Medirá la movilidad reducida, la cual se considerará cuando se obtenga una **limitación final de la movilidad superior o igual al 25%**, reflejando a su vez la dificultad para el uso del transporte público.
+<br>
 
 ## 3️⃣ Evaluación del desempeño.  (BRP-QD) [[Ir arriba]](#Tabla-de-contenidos)
 
