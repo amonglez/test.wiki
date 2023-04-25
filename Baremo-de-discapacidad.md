@@ -26,7 +26,7 @@ Además este nuevo sistema, también trae consigo importantes mejoras:
 	(Esto supuestamente ya estaba establecido de esta forma en la anterior ley, pero en la práctica estaba muy lejos de cumplirse, pudiendo demorarse hasta un año. Veremos si ponen los medios para se efectue en plazo.)
 
 
-# Baremo de discapacidad [[Ir arriba]][1]
+# Baremo de discapacidad [[Ir arriba]](#Tabla-de-contenidos)[1]
 
 Antes que nada, es necesario explicar los conceptos básicos de este Real Decreto, para poder comprender el procedimiento de cara a su posterior aplicación. 
 
