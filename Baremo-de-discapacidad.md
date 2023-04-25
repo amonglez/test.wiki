@@ -37,7 +37,7 @@ classDiagram
 BDGP --|> BLA
 BLA --|> BRP_QD
 BRP_QD .. BFCA : Si procede
-click BDGP href "https://github.com/amonglez/test/wiki/Baremo-de-discapacidad/_edit#1%EF%B8%8F⃣-evaluación-de-las-funciones-y-estructura-corporales-bdgp-ir-arriba"
+click BDGP href "https://github.com/amonglez/test/wiki/Baremo-de-discapacidad#evaluación-de-las-funciones-y-estructura-corporales-bdgp-ir-arriba"
 class BDGP{ 
 	1️⃣ Evaluación de las funciones y estructura corporales.
 	Deficiencia global
