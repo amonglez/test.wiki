@@ -59,8 +59,8 @@ class BFCA {
 }
 ````
 
-### Intervalos de gravedad [[Ir arriba]][1]
-|   	|                                                     	| 🔵 Clase 0 (Nula)<br>0 - 4% 	| 🟢 Clase 1 (Leve)<br>5 - 24% 	| 🟡 Clase 2 (Moderada)<br>25 - 49% 	| 🟠 Clase 3 (Grave)<br>50 - 95% 	| 🔴 Clase 4 (Total)<br>96 - 100% 	|
+### Intervalos de gravedad [[Ir arriba]](#Tabla-de-contenidos)
+|   	|                                                     	| 🔵 Clase 0 (Nula)	| 🟢 Clase 1 (Leve)	| 🟡 Clase 2 (Moderada)	| 🟠 Clase 3 (Grave)	| 🔴 Clase 4 (Total)	|
 |---	|------------------------------------------------------	|--------------------------	|---------------------------	|--------------------------------	|-----------------------------	|------------------------------	|
 | 1️⃣ 	| **Deficiencias Globales**<br>BDGP                    	| 0 - 4%                   	| 5 - 24%                   	| 25 - 49%                       	| 50 - 95%                    	| > 95%                        	|
 | 2️⃣ 	| **Limitaciones**<br>Actividad<br>BLA                 	| 0 - 4%                   	| 5 - 24%                   	| 25 - 49%                       	| 50 - 95%                    	| > 95%                        	|
