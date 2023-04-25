@@ -14,11 +14,11 @@
 
 # Nuevo procedimiento [[Ir arriba]](#Tabla-de-contenidos)
 
-El pasado 20 de abril de 2023 entró en vigor el <a href="https://www.boe.es/eli/es/rd/2022/10/18/888/" target="_blank">Real Decreto 888/2022</a>
+El pasado 20 de abril de 2023 entró en vigor el <a href="https://www.boe.es/eli/es/rd/2022/10/18/888/" target="_blank">Real Decreto 888/2022</a>.
 
-== TODO ==
+La ventaja estrella con respecto a la anterior ley, es que reemplaza (ya era hora, 24 años han tardado💀) el modelo médico de la discapacidad, que solo tenía en cuenta los problemas físicos o cognitivos, ampliando a un **<u>modelo biopsicosocial</u>**. 
 
-La ventaja estrella con respecto a la anterior ley, es que reemplaza (ya era hora, 24 años han tardado💀) el modelo médico de la discapacidad por un **<u>modelo biopsicosocial</u>**. 
+A partir de la hora la perspectiva se amplía teniendo en cuenta las dificultades con el entorno y se incorpora una valoración directa de la persona afectada para saber cuales son sus necesidades específicas. 
 
 Además este nuevo sistema, también trae consigo importantes mejoras:
 
